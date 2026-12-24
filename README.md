@@ -26,6 +26,12 @@ implementation and financial/business-systems experience.
 | [saas-governance-formula-auditor](https://github.com/nalian1984/saas-governance-formula-auditor) | Static auditor for CRM governance: object schemas, validation-rule formulas, RBAC permission matrices and least-privilege checks. | Python, YAML/JSON |
 | [phishing-awareness-simulator](https://github.com/nalian1984/phishing-awareness-simulator) | Email analyzer for SPF/DKIM/DMARC alignment, lookalike domains, suspicious links and social-engineering cues, with security-awareness coaching tips. | Python |
 | [mcp-incident-runbook-server](https://github.com/nalian1984/mcp-incident-runbook-server) | Stdlib MCP server for IT and security incident response with tools (severity triage, runbook lookup, containment checklists, SLA deadlines), runbook:// resources and incident communication prompts. | Python |
+| [enterprise-ai-mcp-governance-suite](https://github.com/nalian1984/enterprise-ai-mcp-governance-suite) | Offline 3-in-1 enterprise AI governance suite: AI agent risk register, approved-tool allowlist validator, and MCP server security & approval gate auditor with drift ledger. | Python |
+| [saas-access-review-auditor](https://github.com/nalian1984/saas-access-review-auditor) | Offline Joiner/Mover/Leaver and SaaS access review auditor comparing HR rosters against Okta, Microsoft 365 and Salesforce exports with license-savings math and approval-gated remediation. | Python |
+| [salesforce-governance-permissions-auditor](https://github.com/nalian1984/salesforce-governance-permissions-auditor) | Offline Salesforce enterprise governance auditor for Profiles, Permission Sets, Sharing Rules and Change-Control exports, catching toxic combos and stale admin access. | Python |
+| [multi-saas-audit-vendor-risk-pack](https://github.com/nalian1984/multi-saas-audit-vendor-risk-pack) | Offline SOC 2 and ISO 27001 evidence verifier across Okta, Microsoft 365 and Salesforce exports plus third-party vendor security questionnaire scoring. | Python |
+| [implementation-cutover-migration-validator](https://github.com/nalian1984/implementation-cutover-migration-validator) | Offline ERP/CRM/billing data migration reconciler and Go/No-Go cutover gatekeeper catching duplicate keys, orphan references and financial balance mismatches. | Python |
+| [saas-security-quickcheck](https://github.com/nalian1984/saas-security-quickcheck) | Free offline quick-scan utility for SaaS user/app CSVs and MCP config JSONs flagging dormant admins, wildcard permissions and unapproved tools. | Python |
 
 ## Education
 
