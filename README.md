@@ -25,6 +25,7 @@ implementation and financial/business-systems experience.
 | [foundry-agent-eval-harness](https://github.com/nalian1984/foundry-agent-eval-harness) | Multi-tool agent and evaluation harness with a tool registry, a deterministic mock LLM, an optional OpenAI/Azure-compatible adapter, YAML/JSON eval suites and Markdown reports. | Python, YAML |
 | [saas-governance-formula-auditor](https://github.com/nalian1984/saas-governance-formula-auditor) | Static auditor for CRM governance: object schemas, validation-rule formulas, RBAC permission matrices and least-privilege checks. | Python, YAML/JSON |
 | [phishing-awareness-simulator](https://github.com/nalian1984/phishing-awareness-simulator) | Email analyzer for SPF/DKIM/DMARC alignment, lookalike domains, suspicious links and social-engineering cues, with security-awareness coaching tips. | Python |
+| [mcp-incident-runbook-server](https://github.com/nalian1984/mcp-incident-runbook-server) | Stdlib MCP server for IT and security incident response with tools (severity triage, runbook lookup, containment checklists, SLA deadlines), runbook:// resources and incident communication prompts. | Python |
 
 ## Education
 
