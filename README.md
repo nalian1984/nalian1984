@@ -38,7 +38,7 @@ implementation and financial/business-systems experience.
 
 ## AI training
 
-- **Anthropic Claude Academy**: including Claude 101, Building with the Claude API, Claude Platform 101 and AI Fluency
+- **Anthropic Claude Academy**: including Claude 101, Building with the Claude API, Claude Platform 101, AI Fluency and Build an MCP server
 - **Microsoft Learn**: AI-103 track and applied learning on Microsoft Foundry AI agents and MCP tool integration
 
 ## Tech I work with
